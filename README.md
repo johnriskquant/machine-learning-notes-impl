@@ -43,7 +43,7 @@ This repository is built to be highly forkable and serves as a practical bridge 
 1. **Clone the repository:**
    ```bash
    git clone https://github.com
-   cd ml-specialization-notes
+   cd machine-learning-notes-impl
    ```
 
 2. **Set up your environment:**
