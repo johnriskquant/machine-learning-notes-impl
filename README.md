@@ -32,9 +32,9 @@ This repository is built to be highly forkable and serves as a practical bridge 
 * [Week 4: Decision Trees](./advanced-algorithms/week-4-decision-trees) — Information gain, entropy metrics, tree ensembles, random forests, and XGBoost mechanics.
 
 #### 🤖 Course 3: Unsupervised Learning, Recommenders, Reinforcement Learning
-* [Week 1: Unsupervised Learning](./unsupervised-systems/week-1-unsupervised) — K-means clustering optimization and Gaussian distribution anomaly detection pipelines.
-* [Week 2: Recommender Systems](./unsupervised-systems/week-2-recommenders) — Collaborative filtering, content-based filtering, deep learning for recommendations, and PCA.
-* [Week 3: Reinforcement Learning](./unsupervised-systems/week-3-reinforcement) — Markov Decision Processes, Q-learning mechanics, bellman equations, and continuous state spaces.
+* [Week 1: Unsupervised Learning](./unsupervised-systems/week-1-unsupervised-learning) — K-means clustering optimization and Gaussian distribution anomaly detection pipelines.
+* [Week 2: Recommender Systems](./unsupervised-systems/week-2-recommender-systems) — Collaborative filtering, content-based filtering, deep learning for recommendations, and PCA.
+* [Week 3: Reinforcement Learning](./unsupervised-systems/week-3-reinforcement-learning) — Markov Decision Processes, Q-learning mechanics, bellman equations, and continuous state spaces.
 
 ---
 
