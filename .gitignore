@@ -1,0 +1,22 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset and generated data folders
+data/
+
+# Notebook/editor and OS files
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
